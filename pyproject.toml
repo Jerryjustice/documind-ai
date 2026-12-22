@@ -1,0 +1,28 @@
+[project]
+name = "documind-ai"
+version = "0.1.0"
+description = "An AI-powered document intelligence and question-answering system using Python."
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "chromadb==1.5.9",
+    "fastapi[standard]>=0.168.1",
+    "groq>=1.7.0",
+    "openpyxl>=3.1.5",
+    "pydantic-settings>=2.16.4",
+    "pypdf>=7.4.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
